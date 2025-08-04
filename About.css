@@ -1,0 +1,407 @@
+body{
+    background: color #FFFFF5; 
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding:5px;
+    margin: 10px;
+    font-weight: 12px
+    
+    
+}
+.header{
+    background-color: #292e36;
+    color:#FFFFF5;
+    padding: 30px ;
+    height: 250px; 
+       
+
+}
+.header h2{
+    justify-items: center;
+}
+.Contact-btn{
+   margin-bottom: 30px;
+   display: flex;
+   justify-content: center;
+   justify-content: space-between;  
+   align-items: center;
+   padding: 0 120px;
+}
+   .Contact-btn img{
+    width: 250px;
+    height: 100px;
+}
+
+
+.contact{
+    color: #FFFFF5;
+    border: 1px solid #E1b168;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 10px;
+    
+    
+    
+    
+}
+.icon img{
+    width: 40px;
+    height: 15px;
+    
+}
+.Reservation-btn{
+    background-color: #E1b168;
+width: 120px;
+height:40px;
+padding: 10px ;
+
+
+
+}
+.nav-links{
+    background-color: black;
+    gap:2rem;
+    display: flex;
+    color: white;
+    background-color:#292e36; border-top: 1px solid #E1b168;
+    border-bottom: 1px solid #E1b168;
+    padding-left: 5px;
+    padding-right: 100px;
+    align-items: cente
+    
+}
+.nav-links img{
+    justify-content: space-between;
+    margin-left: 450px;
+}
+h2{
+     border-top: 1px solid #FFFFF5;
+    border-bottom: 1px solid #FFFFF5;
+    width: 10%;
+    margin-left: 550px;
+}
+.Threeimage-sec{
+    background-color: #FFFFF5;
+}
+.Qualiy-traditon{
+display: flex;
+padding: 50px;
+margin-right: 30px;
+
+
+}
+.part-1 h3{
+    border-bottom: 1px solid #e2b646;
+    border-top:1px solid #e2b646 ;
+    height: 20px;
+    max-width: 120px;
+
+}
+.key-button{
+color: #e2b646;
+border: 1px solid #e2b646;
+background-color: white;
+height: 40px;
+width: 150px;
+}
+
+
+
+.Curve{
+    position:relative ;
+    display:inline-block ;
+    margin-bottom:30px ;
+    margin-left: 300px;
+}
+.main-image{
+    width:400px ;
+    height:auto ;
+    z-index:2 ;
+    position: relative;
+    display: block;
+}
+.top-right{
+    position: absolute;
+    top: -5px;
+    right: -30px;
+    width: 150px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.bottom-left{
+    position:relative;
+    bottom: -5px;
+    left: -10px;
+    width:200px ;
+    border: 10px;
+    z-index:30px;
+}
+.lett-bottom img{
+    padding: 10px;
+}
+
+
+
+
+.backround-img{
+    background-image: url('./images/about_images/about_counts.webp');
+    background-color:rgba(0,0,0,0,7) ;
+    background-blend-mode: darken;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    max-width: 1500px;
+}
+.All-menu{
+    margin: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.border{
+    border: 1px solid #E1b168;
+    display: flex;
+}
+.Team{
+    height: 300px;
+    
+}
+.Team-prof{
+    text-align: center;
+
+}
+.Team-prof h4{
+    border-bottom: 1px solid #e2b646;
+    border-top:1px solid #e2b646 ;
+    max-width: 50px;
+    margin-left: 600px;
+
+
+}
+
+.Chefs{
+    display: flex;
+    gap:0.2rem; 
+    margin-left: 300px;
+    width:40px;
+    max-width: 100px;   
+}
+.Frame img{
+    width:170px;
+    height:100 px;
+
+
+}
+.Meet-client{
+    background-color: #292e36;
+    color: #FFFFF5;
+    justify-items: center;
+    height: 500px;
+    padding: 60px;
+}
+.Meet-client h5{
+    margin-right: 600px;
+    width: 100px;
+}
+
+.Daniyal{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.Daniyal p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+}
+.Designer p{
+    text-align: center;
+    color: #E1b168 ;
+}
+
+
+
+
+.garlary{
+text-align: center;
+height: 500px;
+    
+}
+.GALARY{
+    padding: 30px;
+}
+h5{
+    border-bottom: 1px solid #E1b168;
+    border-top:1px solid #E1b168 ;
+    max-width: 250px;
+    width: 60px;
+    margin-left: 580px;
+    
+}
+.images{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    padding-left: 400px; 
+}
+
+.one-image{
+    width: 100px;
+    height: 120px;
+    
+}
+.two-image{
+    width: 100px;
+    height: 120px;
+}
+.three-image{
+    width: 100px;
+    height: 140px;
+
+
+}
+.four-image{
+    width: 100px;
+    height: 100px;
+}
+
+.image-2 img{
+    width: 350px;
+    height:250px ;
+}
+
+.contact-section{
+    background-image: url('./images/homepage_images/reservation-bg.webp');
+    background-color:rgba(0,0,0,0,7) ;
+    background-blend-mode: darken;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+
+}
+.backround-color{ 
+    color: #fff;
+    height: 200px;
+    justify-items: center;
+    padding: 100px;
+}
+.Reserve{
+justify-items:center;
+border: 1px solid #343942;
+background-color: #292e36;
+height: 200px;
+width: 500px;
+padding: 50px;
+}
+.Reserve h4{
+    border-bottom:1px solid #e2b646 ;
+    border-top: 1px solid #e2b646;
+}
+.information1{
+     border: 0.5px solid #e2b646;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 90px;
+    
+}
+
+.information{
+    border: 0.5px solid #e2b646;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 50px;
+}
+
+.bottun-reserve{
+    padding: 5px 15px;
+
+}
+.footer-part{
+    background-color:#292e36;
+    color: #fff8f5;
+
+}
+.footer-container{
+align-items: center;
+    display: flex;
+    margin-left: 160px;
+ 
+
+
+}
+.footer-column{
+    padding: 60px;
+    align-items: center;
+    padding-left: 30px;
+
+
+    
+}
+.footer-column h4{
+    border-bottom: 1px solid #fff;
+}
+.footer-columnlogo{
+padding: 60px;
+width: 60px;
+
+
+}
+.Social-icon{
+    padding-left: 350px;
+    margin: 20px;
+}
+.Working-time{
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+}
+ .Working-time {
+    border-top: #E1b168;
+    border-bottom: #E1b168;
+    
+
+}
+.contact-me strong{
+    color: #e2b646;
+}
+.contact-hours strong{
+    color: #e2b646;
+}
+.contact-me h4{
+    border-top: 1px solid #E1b168;
+    border-bottom:1px solid #E1b168 ;
+    width: 80px;
+    
+}
+
+.contact-hours h4{
+    border-top: 1px solid #E1b168;
+    border-bottom:1px solid #E1b168;
+    }
+.copy-right{
+    display: flex; 
+    border-top: 1px solid #e2b646;
+    gap: 10rem;
+    margin: 2px 60px;
+}
+.copy-right span{
+    color: #e2b646;
+}
+
+
+
+
+
+
+
+
+
+

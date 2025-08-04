@@ -1,0 +1,357 @@
+body{
+    background: color #FFFFF5; 
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding:5px;
+    margin: 10px;
+    font-weight: 12px
+    
+    
+}
+.header{
+     background-color: #292e36;
+    color:#FFFFF5;
+    padding: 30px ;
+    height: 250px; 
+}
+
+.Contact-btn{
+   margin-bottom: 30px;
+   display: flex;
+   justify-content: center;
+   justify-content: space-between;  
+   align-items: center;
+   padding: 0 120px;
+} 
+.Contact-btn img{
+    width: 250px;
+    height: 100px;
+}
+
+
+.contact{
+    color: #FFFFF5;
+    border: 1px solid #E1b168;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 10px;
+}
+.icon img{
+    width: 40px;
+    height: 15px;
+    
+}
+.Reservation-btn{
+    background-color: #E1b168;
+width: 120px;
+height:40px;
+padding: 10px ;
+
+}
+.nav-links{
+    background-color: black;
+    gap:2rem;
+    display: flex;
+    color: white;
+    background-color:#292e36; border-top: 1px solid #E1b168;
+    border-bottom: 1px solid #E1b168;
+    padding-left: 5px;
+    padding-right: 100px;
+    align-items: cente
+    
+}
+.nav-links img{
+    justify-content: space-between;
+    margin-left: 450px;
+
+}
+h2{
+    border-top: 1px solid #FFFFF5;
+    border-bottom: 1px solid #FFFFF5;
+    width: 10%;
+    margin-left: 550px;
+}
+.team-sec{
+    text-align: center;
+    padding: 50px 20px;
+}
+.team-sec h4{
+    font-size: 14px;
+    margin-bottom: 5px;
+    letter-spacing:2px ;
+    border-bottom: 1px solid #E1b168;
+    border-top: 1px solid #E1b168;
+    max-width: 60px;
+    margin-left: 600px;
+
+
+}
+.team-sec h1{
+    font-size: 28px;
+    margin-bottom: 40px;
+
+}
+.team-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+
+}
+.chef-card{
+    position: relative;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: ;
+}
+.chef-card img{
+    width: 100%;
+    border-radius: 10px;
+    height: auto;
+}
+.chef-card h3{
+    margin: 15px 0 5px;
+    font-size: 18px;
+}
+.chef-card p{
+    color:#292e36;
+    font-size: 14px;
+}
+.social-icon{
+    background-color: #292e36;text-decoration: none;
+    margin:0 5px;
+    font-size: 14px;
+}
+.social-icon img{
+    width: 100px;
+}
+.Meet-client{
+    background-color: #292e36;
+    color: #FFFFF5;
+    justify-items: center;
+    height: 500px;
+    padding: 60px;
+}
+.Meet-client h5{
+    margin-left: 30px;
+    width: 100px;
+    border-bottom: 1px solid #E1b168;
+    border-top: 1px solid #E1b168;
+}
+
+.Daniyal{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.Daniyal p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align:center;
+}
+.Designer p{
+    text-align: center;
+    color: #E1b168 ;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    align-items: center;
+    gap: 1rem;
+}
+text-section{
+    width: 50%;
+    padding-right: 40px;
+}
+.tagline{
+    border-bottom:1px solid #E1b168 ;
+    border-top: 1px solid #E1b168;
+    width: 15%;
+
+}
+
+.progress label{
+    display: block;
+    margin-bottom:5px ;
+    font-weight:bold ;
+    font-size: 14px;
+}
+.progress-bar{
+    width: 80%;
+    background-color: #eee;
+    height:6px ;
+    border-radius:5px ;
+    margin-bottom: 30px;
+    overflow:hidden;
+}
+.description{
+    font-size: 14px;
+    margin-bottom: 30px;
+    text-align:justify;
+
+}
+.fill{
+    height: 100%;
+    border-radius: 5px;
+    background-color: #292e36;
+}
+
+.fill-1{
+    width: 95%;
+}
+.fill-2{
+    width:70% ;
+}
+.fill-3{
+    width:85% ;
+}
+.btn{
+    border: 1px solid #E1b168;
+    color: #E1b168;
+    height: 40px;
+}
+.Image-section{
+    width: 50%;
+    margin-right: 30px;
+
+}
+.Image-section img{
+    width: 100%;
+    height: 500px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+.contact-section{
+    background-image: url('./images/homepage_images/reservation-bg.webp');
+    background-color:rgba(0,0,0,0,7) ;
+    background-blend-mode: darken;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+
+}
+.backround-color{ 
+    color: #fff;
+    height: 200px;
+    justify-items: center;
+    padding: 100px;
+}
+.Reserve{
+justify-items:center;
+border: 1px solid #343942;
+background-color: #292e36;
+height: 200px;
+width: 500px;
+padding: 50px;
+}
+.Reserve h4{
+    border-bottom:1px solid #e2b646 ;
+    border-top: 1px solid #e2b646;
+}
+.information1{
+     border: 0.5px solid #e2b646;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 90px;
+    
+}
+
+.information{
+    border: 0.5px solid #e2b646;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 50px;
+}
+
+.bottun-reserve{
+    padding: 5px 15px;
+
+}
+.footer-part{
+    background-color:#292e36;
+    color: #fff8f5;
+}
+.footer-container{
+align-items: center;
+    display: flex;
+    margin-left: 160px;
+ 
+
+
+}
+.footer-column{
+    padding: 60px;
+    align-items: center;
+    padding-left: 30px;
+
+
+    
+}
+.footer-column h4{
+    border-bottom: 1px solid #fff;
+}
+.footer-columnlogo{
+padding: 60px;
+width: 60px;
+
+
+}
+.Social-icon{
+    padding-left: 350px;
+    margin: 20px;
+}
+.Working-time{
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+}
+ .Working-time {
+    border-top: #E1b168;
+    border-bottom: #E1b168;
+    
+
+}
+.contact-me strong{
+    color: #e2b646;
+}
+.contact-hours strong{
+    color: #e2b646;
+}
+.contact-me h4{
+    border-top: 1px solid #E1b168;
+    border-bottom:1px solid #E1b168 ;
+    width: 80px;
+    
+}
+
+.contact-hours h4{
+    border-top: 1px solid #E1b168;
+    border-bottom:1px solid #E1b168;
+    }
+.copy-right{
+    display: flex;
+    border-top: 1px solid #e2b646;
+    gap: 10rem;
+    margin: 2px 60px;
+}
+.copy-right span{
+    color: #e2b646;
+}
+
+

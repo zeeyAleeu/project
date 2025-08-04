@@ -1,0 +1,139 @@
+body{
+    background: color #FFFFF5; 
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding:5px;
+    margin: 10px;
+    font-weight: 12px
+    
+    
+    
+}
+.header{
+    background-color: #292e36;
+    color:#FFFFF5;
+    padding: 30px ;
+    height: 250px; 
+       
+
+}
+.header h2{
+    justify-items: center;
+}
+.Contact-btn{
+   margin-bottom: 30px;
+   display: flex;
+   justify-content: center;
+   justify-content: space-between;  
+   align-items: center;
+   padding: 0 120px;
+}
+ .Contact-btn img{
+    width: 250px;
+    height: 100px;
+}
+
+
+.contact{
+    color: #FFFFF5;
+    border: 1px solid #E1b168;
+    height: 20px;
+    width: 130px;
+    font-size: 15px; 
+    padding: 6px 10px;
+    
+    
+    
+    
+}
+.icon img{
+    width: 40px;
+    height: 15px;
+    
+}
+.Reservation-btn{
+    background-color: #E1b168;
+width: 120px;
+height:40px;
+padding: 10px ;
+
+
+
+}
+.nav-links{
+    background-color: black;
+    gap:2rem;
+    display: flex;
+    color: white;
+    background-color:#292e36; border-top: 1px solid #E1b168;
+    border-bottom: 1px solid #E1b168;
+    padding-left: 5px;
+    padding-right: 100px;
+    align-items: cente
+    
+}
+.nav-links img{
+    justify-content: space-between;
+    margin-left: 450px;
+} 
+h2{
+     border-top: 1px solid #FFFFF5;
+    border-bottom: 1px solid #FFFFF5;
+    width: 100px;
+    margin-left: 550px;
+    padding-left: 2px;
+} 
+.Gellary-sec{
+    height:300px;
+    background-color: #FFFFF5;
+}
+
+.Gallery-container{
+    margin-bottom: 100px;
+}
+
+.Gallery-1{
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-right: 100px;
+}
+
+.Gallery-2{
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+
+
+}
+.images-4 img{
+    width: 450px;
+    padding-top: 70px;
+    padding-left: 80px;
+    margin-top: 150px;
+
+
+}
+.images-1 img{
+     height: 230px;
+     width: 200px;
+     margin-top: 250px;   
+
+}
+
+
+.images-2 img{
+    height: 250px;
+}
+.images-3 img{
+    width: 400px;
+}
+.button-g{
+    color: #E1b168;
+    border: 1px solid #E1b168;
+    padding: 10px;
+    margin-left: 600px;
+    margin-top: 10px;
+
+
+}

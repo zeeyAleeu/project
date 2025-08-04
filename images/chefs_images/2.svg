@@ -1,0 +1,23 @@
+<svg width="1376" height="428" viewBox="0 0 1376 428" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="428" fill="#C4C4C4"/>
+<mask id="mask0_1_7648" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="428">
+<rect width="320" height="428" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask0_1_7648)">
+<rect x="-7" y="476" width="524" height="349" transform="rotate(-90 -7 476)"/>
+</g>
+<rect x="352" width="320" height="428" fill="#C4C4C4"/>
+<mask id="mask1_1_7648" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="352" y="0" width="320" height="428">
+<rect x="352" width="320" height="428" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask1_1_7648)">
+<rect x="344" y="-11" width="336" height="504"/>
+</g>
+<rect x="704" width="672" height="428" fill="#C4C4C4"/>
+<mask id="mask2_1_7648" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="704" y="0" width="672" height="428">
+<rect x="704" width="672" height="428" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask2_1_7648)">
+<rect x="684" y="-114" width="712" height="622"/>
+</g>
+</svg>
